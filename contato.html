@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projeto Portfólio">
+    <meta name="author" content="Generation Brasil">
+    <meta name="keywords" content="HTML, CSS, JavaScript">
+
+    <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg" />
+
+    <title>Contato</title>
+</head>
+
+<body>
+  <!-- Cabeçalho da Página (header) -->
+  <header>
+    <!-- Título do cabeçalho -->
+    <h1>Generation Brasil</h1>
+
+    <!-- Menu de Navegação -->
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Seção Principal da Página (main) -->
+  <main>
+    <!-- Seção do Formulário -->
+    <form action="#" method="submit" id="formulario">
+        <label for="nome">Nome: </label> <br/>
+        <input id="name" type="text" name="name" placeholder="Digite seu nome" />
+        <span id="errNome"></span>
+        <br/><br/>
+
+        <label for="email">Email: </label> <br/>
+        <input id="email" type="text" name="email" placeholder="Digite seu email" />
+        <span id="errEmail"></span>
+        <br/><br/>
+
+        <label for="subject">Assunto: </label> <br/>
+        <input id="subject" type="text" name="subject" placeholder="Digite o assunto da mensagem" />
+        <span id="errSubject"></span>
+        <br/><br/>
+
+        <label for="message">Mensagem: </label> <br/>
+        <textarea id="message" name="message" placeholder="Digite sua mensagem"></textarea>
+        <br/><br/>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <!-- Seção do Google Maps -->
+    <article>
+      <address>
+        <p>Rua Fernando Abbott, Cristo Redentor</p>
+        <p>São Paulo - SP</p>
+      </address>
+
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13819.991816577418!2d-51.177873291949744!3d-30.008215131072465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95197772b91c9141%3A0x803125c9478fdc91!2sRua%20Fernando%20Abbott%2C%20387%20-%20Cristo%20Redentor%2C%20Porto%20Alegre%20-%20RS%2C%2091040-360!5e0!3m2!1spt-BR!2sbr!4v1767716944141!5m2!1spt-BR!2sbr" 
+        width="400" 
+        height="250" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+    </article>
+  </main>
+
+  <!-- Rodapé da Página (footer) -->
+  <footer>
+    <!-- Seção de Contato - Redes Sociais-->
+    <section>
+        <a href="https://www.linkedin.com/in/eduardo-pagel-827536127" target="_blank">
+          <img src="assets/img/linkedin.svg" alt="LinkedIn" />
+        </a>
+
+        <a href="https://github.com/eduardopagel140" target="_blank">
+          <img src="assets/img/github.svg" alt="Github" />
+        </a>
+
+        <a href="https://www.instagram.com/eduardo_pagel" target="_blank">
+          <img src="assets/img/instagram.svg" alt="Instagram" />
+        </a>
+    </section>
+
+    <h3>
+      Feito com 🖤 por Eduardo Pagel | Generation Brasil - 2026
+    </h3>
+  </footer>
+</body>
+
+</html>
