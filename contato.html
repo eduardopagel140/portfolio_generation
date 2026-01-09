@@ -2,22 +2,25 @@
 <html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Projeto Portfólio">
-    <meta name="author" content="Generation Brasil">
-    <meta name="keywords" content="HTML, CSS, JavaScript">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projeto Portfólio">
+  <meta name="author" content="Generation Brasil">
+  <meta name="keywords" content="HTML, CSS, JavaScript">
 
-    <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg" />
 
-    <title>Contato</title>
+  <!-- Link para a Folha de Estilo da Página - CSS -->
+	<link rel="stylesheet" href="assets/css/style.css" />
+
+  <title>Portfólio | Contato</title>
 </head>
 
 <body>
   <!-- Cabeçalho da Página (header) -->
   <header>
     <!-- Título do cabeçalho -->
-    <h1>Generation Brasil</h1>
+    <h1>Eduardo Pagel - Generation Brasil</h1>
 
     <!-- Menu de Navegação -->
     <nav>
@@ -29,33 +32,29 @@
   </header>
 
   <!-- Seção Principal da Página (main) -->
-  <main>
+  <main class="main_contato">
     <!-- Seção do Formulário -->
     <form action="#" method="submit" id="formulario">
-        <label for="nome">Nome: </label> <br/>
+        <label for="nome">Nome: </label>
         <input id="name" type="text" name="name" placeholder="Digite seu nome" />
         <span id="errNome"></span>
-        <br/><br/>
 
-        <label for="email">Email: </label> <br/>
+        <label for="email">Email: </label>
         <input id="email" type="text" name="email" placeholder="Digite seu email" />
         <span id="errEmail"></span>
-        <br/><br/>
 
-        <label for="subject">Assunto: </label> <br/>
+        <label for="subject">Assunto: </label>
         <input id="subject" type="text" name="subject" placeholder="Digite o assunto da mensagem" />
         <span id="errSubject"></span>
-        <br/><br/>
 
-        <label for="message">Mensagem: </label> <br/>
+        <label for="message">Mensagem: </label>
         <textarea id="message" name="message" placeholder="Digite sua mensagem"></textarea>
-        <br/><br/>
 
         <button type="submit">Enviar</button>
     </form>
 
     <!-- Seção do Google Maps -->
-    <article>
+    <article class="article_mapa">
       <address>
         <p>Rua Fernando Abbott, Cristo Redentor</p>
         <p>São Paulo - SP</p>
@@ -94,6 +93,8 @@
       Feito com 🖤 por Eduardo Pagel | Generation Brasil - 2026
     </h3>
   </footer>
+
+  <script src="assets/js/script.js"></script>
 </body>
 
 </html>
